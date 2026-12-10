@@ -95,8 +95,8 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "0.6.1",
-    "@electric-sql/pglite-socket": "0.3.1",
+    "@electric-sql/pglite": "0.6.2",
+    "@electric-sql/pglite-socket": "0.3.2",
     "@eslint/js": "10.0.1",
     "@modelcontextprotocol/client": "^2.3.1",
     "@sarutobi-sasuke/mcp-eval-harness": "github:SarutobiSasuke8/mcp-eval-harness#077c74a60ccd6d9061e35f882ffd3db5f5d17052",
@@ -109,7 +109,7 @@
     "tsx": "4.23.15",
     "typescript": "5.9.3",
     "typescript-eslint": "8.74.0",
-    "@electric-sql/pglite-age": "0.1.1"
+    "@electric-sql/pglite-age": "0.1.2"
   },
   "overrides": {
     "@hono/node-server": "2.0.12",
